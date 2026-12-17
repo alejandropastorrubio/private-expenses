@@ -79,5 +79,5 @@ This is the public copy of the app I built for myself. The private one has my ow
 - One user. No sharing and no budgets.
 - Android and Chrome are the tested path. Fingerprint unlock needs a browser that supports passkey encryption (PRF).
 - Payment capture reads notifications in Spanish or English that give the amount in pounds. Other wordings need a change in `src/lib/bankNotification.ts`.
-- The automated tests cover encryption, fares, notifications and which change wins when syncing. The sync with the server and the screens are only checked by hand.
+- The automated tests cover encryption, fares, notifications and which change wins when syncing. Uploading to the server and the screens have no automated tests.
 - What the encryption does not protect against: [DESIGN.md](DESIGN.md#what-it-does-not-protect-against).
