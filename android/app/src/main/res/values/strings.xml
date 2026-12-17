@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Expenses Capture</string>
+    <string name="channel_payments">Card payments</string>
+    <string name="tap_to_add">Tap to add to Expenses</string>
+    <string name="add_by_hand">Add this payment by hand (Expenses can\'t receive it yet)</string>
+</resources>
